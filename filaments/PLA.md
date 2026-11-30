@@ -1,4 +1,4 @@
-#PLA ELEGOO 
+# PLA ELEGOO 
 
 0,4 mm: 215 °C / 4,0 mm³/s
 0,6 mm: 215 °C / 4,5 mm³/s

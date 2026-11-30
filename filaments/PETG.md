@@ -1,4 +1,4 @@
-#PETG ELEGOO 
+# PETG ELEGOO 
 
 0,4 mm: 260 °C / 4,0 mm³/s
 0,6 mm: 260 °C / 4,5 mm³/s
