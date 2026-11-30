@@ -19,4 +19,3 @@ Aufbau:
 │
 └── troubleshooting/
     └── common-problems.md
-
