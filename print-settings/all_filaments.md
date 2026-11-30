@@ -13,7 +13,7 @@
 - no prolemns of material on temperatures of 80c
 - is somewhat more difficult to printer
 
-#TPU
+# TPU
 
 - printer needs a direct extruder to handle this kind of filament
 - It is rubber-like and can be used as a gasket
