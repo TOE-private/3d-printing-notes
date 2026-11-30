@@ -1,0 +1,17 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Temporäre Dateien
+*.tmp
+*.bak
+*~
+
+# Editor-Dateien
+*.swp
+
+#security
+*.key
